@@ -111,7 +111,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -150,7 +149,6 @@ allure-results
 # idea / vscode / macos
 .idea
 .DS_Store
-.vscode
 
 key.yaml
 /data/
@@ -188,3 +186,5 @@ cov.xml
 *-structure.json
 *.dot
 .python-version
+config.bat
+node_modules
