@@ -11,6 +11,8 @@ from metagpt.ext.spo.components.optimizer import PromptOptimizer
 from metagpt.ext.spo.utils.llm_client import SPO_LLM, RequestType
 
 
+import utils.transport
+import utils.session
 def load_yaml_template(template_path: Path) -> Dict:
     if template_path.exists():
         with open(template_path, "r", encoding="utf-8") as f:
