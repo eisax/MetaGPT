@@ -13,6 +13,8 @@ from metagpt.roles import (
 from metagpt.team import Team
 
 
+import utils.transport
+import utils.session
 # https://docs.chainlit.io/concepts/starters
 @cl.set_chat_profiles
 async def chat_profile() -> list[cl.ChatProfile]:
